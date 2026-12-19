@@ -1,0 +1,1 @@
+# scamshorts-legal
